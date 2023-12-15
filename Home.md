@@ -1,1 +1,1 @@
-Welcome to the iam-mindmap wiki!
+프로젝트를 진행하며 생긴 문제나 추가할 기능등을 정리하고 있습니다.
